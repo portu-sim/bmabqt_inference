@@ -1,6 +1,8 @@
-# BMAB Local Inference CLI
+# bmabqt_inference
 
-ComfyUI 없이 로컬 Python/PyTorch 스크립트로 BMAB 관련 추론을 실행하는 최소 프로젝트입니다.
+`bmabqt_inference` is the isolated inference subprocess environment for `bmabqt`, keeping PyTorch and vision-model dependencies out of the main ComfyUI extension.
+
+ComfyUI 본체나 `comfyui_bmabqt` 플러그인에 PyTorch, MoGe, YOLO, SAM 같은 무거운 추론 의존성을 직접 섞지 않기 위해 분리한 로컬 inference CLI 프로젝트입니다. `bmabqt`는 필요할 때 이 환경을 subprocess로 호출해서 이미지 기반 추론 결과를 가져오는 구조를 전제로 합니다.
 
 기본 모델 구성은 `comfyui_bmabqt`와 맞췄습니다.
 
